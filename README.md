@@ -63,8 +63,13 @@
 <h3 align="center">📊 Actividad en GitHub</h3>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&bg_color=111231&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_color=1e293b" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&bg_color=111231&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=TU_USUARIO_GITHUB&background=111231&border=1e293b&stroke=1e293b&ring=38bdf8&fire=38bdf8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO_GITHUB&bg_color=111231&color=e2e8f0&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=false&border_color=1e293b" width="95%" alt="Contribution Graph" />
 </div>
 
 <!-- Ola Inferior -->
