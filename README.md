@@ -5,13 +5,13 @@
 
 <!-- Badges de Contacto -->
 <div align="center">
-  <a href="https://linkedin.com/in/tu-usuario" target="_blank">
+  <a href="https://www.linkedin.com/in/francisco-mujica/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111231?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/TU_USUARIO_GITHUB" target="_blank">
+  <a href="https://github.com/FranciscoMujicadev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-111231?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
   </a>
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:franciscomujica.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-111231?style=for-the-badge&logo=gmail&logoColor=f43f5e" alt="Email" />
   </a>
 </div>
